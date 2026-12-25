@@ -22,6 +22,12 @@
     "secondaryAction": {
       "target": "api-temelleri",
       "label": "API sözleşmeleri"
+    },
+    "announcement": {
+      "enabled": true,
+      "target": "gib-2026-12-28-degisiklikleri",
+      "label": "Gelecek Değişiklikler",
+      "ariaLabel": "28 Aralık 2026 tarihli e-Fatura değişikliklerini inceleyin"
     }
   },
   "sections": [
@@ -342,6 +348,34 @@
           "homeCard": {
             "label": "Gelen Fatura",
             "description": "Alınan UBL alanlarının API ve ERP karşılıkları."
+          }
+        }
+      ]
+    },
+    {
+      "label": "Gelecek Değişiklikler",
+      "description": "28 Aralık 2026 tarihli e-Fatura kuralları",
+      "icon": "future",
+      "pages": [
+        {
+          "slug": "gib-2026-12-28-degisiklikleri",
+          "title": "28 Aralık 2026 GİB Değişiklikleri",
+          "description": "Yatırım teşvik istisna kodları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.",
+          "eyebrow": "Gelecek Değişiklikler",
+          "keywords": [
+            "Gelecek Değişiklikler",
+            "GİB",
+            "istisna",
+            "308",
+            "339",
+            "YATIRIMTESVIK",
+            "AccountingCost",
+            "muhasebe kodu"
+          ],
+          "homeCard": {
+            "label": "Gelecek Değişiklikler",
+            "description": "İstisna kodu ve AccountingCost kuralları ile hazırlık kontrolü.",
+            "action": "Planlanan değişiklikleri inceleyin"
           }
         }
       ]
