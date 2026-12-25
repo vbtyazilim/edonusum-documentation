@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<!-- vbt:head:start -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>28 Aralık 2026 GİB Değişiklikleri — e-Arşiv Fatura Entegrasyon Rehberi</title>
+<meta name="description" content="YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.">
+<meta name="author" content="VBT Yazılım">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://vbtyazilim.github.io/edonusum-documentation/guides/e-arsiv-fatura/docs/gib-2026-12-28-degisiklikleri.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="VBT e-Dönüşüm Dokümantasyon">
+<meta property="og:title" content="28 Aralık 2026 GİB Değişiklikleri — e-Arşiv Fatura Entegrasyon Rehberi">
+<meta property="og:description" content="YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.">
+<meta property="og:url" content="https://vbtyazilim.github.io/edonusum-documentation/guides/e-arsiv-fatura/docs/gib-2026-12-28-degisiklikleri.html">
+<meta property="og:image" content="https://vbtyazilim.github.io/edonusum-documentation/assets/readme-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="28 Aralık 2026 GİB Değişiklikleri — e-Arşiv Fatura Entegrasyon Rehberi">
+<meta name="twitter:description" content="YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.">
+<meta name="twitter:image" content="https://vbtyazilim.github.io/edonusum-documentation/assets/readme-cover.png">
+<script src="../../../assets/vbt-document-template/features/theme/theme-boot.js"></script>
+<link rel="icon" type="image/svg+xml" href="../../../assets/vbt-document-template/assets/vbt-mark.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="../../../assets/vbt-document-template/favicon-48.png">
+<link rel="apple-touch-icon" href="../../../assets/vbt-document-template/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/vbt-document-template/feature-packages/full.css">
+<!-- vbt:head:end -->
+</head>
+<body class="docs-page">
+<!-- vbt:topbar:start -->
+<a class="skip-link" href="#main-content">İçeriğe atla</a>
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+<header class="docs-topbar"><div class="docs-topbar-inner">
+<button class="docs-menu-toggle" type="button" data-docs-nav-toggle aria-label="Doküman menüsünü aç"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+<a class="docs-brand" href="../index.html"><span class="docs-brand-mark vbt-brand-mark" aria-hidden="true"></span><span>e-Arşiv Fatura</span></a>
+<nav class="docs-top-links" aria-label="Üst navigasyon"><a href="../../../index.html">Ana Sayfa</a><a href="earsiv-fatura-nedir.html">Rehber</a><a href="entegrator-api-endpoint-referansi.html">API</a><a href="sss.html">SSS</a><a href="../../../iletisim.html">Çözüm Merkezi</a></nav>
+<div class="docs-top-actions"><a class="author-link" href="https://www.vbt.com.tr/" rel="author" aria-label="vbt.com.tr ana sayfasına dön">vbt.com.tr</a><button class="search-trigger" type="button" onclick="search.openSearch()" aria-label="Arama yap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><line x1="21" y1="21" x2="15" y2="15"></line></svg><span>Ara</span><kbd>Ctrl+K</kbd></button><button class="theme-toggle" type="button" onclick="theme.toggleTheme()" aria-label="Koyu temaya geç"><span class="theme-toggle-icon">☀️</span><span class="theme-toggle-label">Koyu tema</span></button></div>
+</div></header>
+<!-- vbt:topbar:end -->
+<!-- vbt:sidebar:start -->
+<div class="docs-overlay" data-docs-overlay></div>
+<div class="docs-shell">
+<aside class="docs-sidebar" data-docs-sidebar><div class="docs-sidebar-inner"><div class="docs-nav-group">
+<div class="docs-nav-label">Başlangıç</div>
+<a class="docs-nav-link" href="earsiv-fatura-nedir.html">e-Arşiv Fatura Nedir?</a>
+<a class="docs-nav-link" href="gib-teknik-gereksinimleri.html">GİB Referansı</a>
+</div>
+<div class="docs-nav-group">
+<div class="docs-nav-label">Uygulama</div>
+<a class="docs-nav-link" href="kullanim-senaryolari.html">Kullanım Senaryoları</a>
+<a class="docs-nav-link" href="iptal-itiraz-durum-takibi.html">İptal ve İtiraz Durum Takibi</a>
+<a class="docs-nav-link" href="entegrator-sorumluluklari.html">Entegratör Sorumlulukları</a>
+<a class="docs-nav-link" href="platform-sorumluluklari.html">Platform Sorumlulukları</a>
+</div>
+<div class="docs-nav-group">
+<div class="docs-nav-label">API</div>
+<a class="docs-nav-link" href="entegrator-api-endpoint-referansi.html">Entegratör API Endpoint Referansı</a>
+<a class="docs-nav-link" href="portal-api-endpoint-referansi.html">Portal API Endpoint Referansı</a>
+<a class="docs-nav-link" href="request-ornekleri.html">Request Örnekleri</a>
+<a class="docs-nav-link" href="request-ubl-xml-mapping.html">Request → UBL XML Mapping</a>
+</div>
+<div class="docs-nav-group">
+<div class="docs-nav-label">Gelecek Değişiklikler</div>
+<a class="docs-nav-link active" href="gib-2026-12-28-degisiklikleri.html">28 Aralık 2026 GİB Değişiklikleri</a>
+</div>
+<div class="docs-nav-group">
+<div class="docs-nav-label">Referans</div>
+<a class="docs-nav-link" href="teknik-referans.html">Teknik Referans</a>
+<a class="docs-nav-link" href="changelog.html">Changelog</a>
+<a class="docs-nav-link" href="sss.html">Sıkça Sorulan Sorular</a>
+</div></div></aside>
+<!-- vbt:sidebar:end -->
+<main class="docs-main" id="main-content" tabindex="-1"><article class="docs-article">
+<!-- vbt:article-header:start -->
+<header class="docs-article-header"><p class="docs-eyebrow">Gelecek Değişiklikler</p><h1>28 Aralık 2026 GİB Değişiklikleri</h1><p class="docs-lead">YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.</p></header>
+<!-- vbt:article-header:end -->
+<section id="gib-2026-12-28-degisiklikleri">
+<div class="callout callout-warning"><b>GİB paketinin yürürlük tarihi 28.12.2026'dır.</b> Geçişe kadar mevcut üretim davranışı geçerlidir.</div>
+
+<h2 id="kapsam">Kapsam</h2>
+<p>Değişiklikler <code>ProfileId=EARSIVFATURA</code> ve <code>InvoiceTypeCode=YTBISTISNA</code> ile düzenlenen yatırım teşvik istisna faturasındaki istisna kodlarını ve tüm e-Arşiv Fatura tiplerinde isteğe bağlı kullanılan <code>AccountingCost</code> alanını kapsar. </p>
+<p>Kontroller fatura oluşturma, güncelleme ve önizleme işlemlerinde uygulanır; faturanın düzenlenme tarihi sonucu değiştirmez.</p><!-- vbt-source: GİB e-Fatura paketi 23.12.2026 duyurusu; OutgoingInvoiceService; EArchive akışı -->
+
+<h2 id="uygulama-kapsami">Uygulama kapsamı</h2>
+<div class="table-wrapper"><table><thead><tr><th>Entegrasyon durumu</th><th>Uygulanacak sözleşme</th></tr></thead><tbody>
+<tr><td>Yeni entegrasyon</td><td>Bu sayfadaki istisna kodu ve <code>AccountingCost</code> kuralları başlangıç sözleşmesi olarak uygulanmalıdır.</td></tr>
+<tr><td>Mevcut entegrasyon</td><td>Yatırım teşvik istisna faturası düzenleniyorsa belge toplamındaki vergi satırları, <code>AccountingCost</code> gönderiliyorsa alanın değeri güncellenmelidir. İkisi de kullanılmıyorsa entegrasyonda değişiklik gerekmez.</td></tr>
+</tbody></table></div>
+
+<h2 id="entegratorler-icin">Entegratörler için</h2>
+<p>JSON, platform XML ve hazır UBL gönderimlerinde aynı kurallar geçerlidir.</p>
+<div class="table-wrapper"><table><thead><tr><th>Sözleşme alanı</th><th>28.12.2026 etkisi</th><th>Yapılacak işlem</th></tr></thead><tbody>
+<tr><td>Belge toplamındaki vergi satırları</td><td>Yatırım teşvik istisna faturasında her satırda istisna kodu <code>308</code> veya <code>339</code> aranır.</td><td>KDV dışındaki vergiler dahil her satırda kod gönderilmelidir.</td></tr>
+<tr><td><code>AccountingCost</code></td><td>Alan doluysa değeri bütün fatura tiplerinde kod listesine göre denetlenir.</td><td>Listede yer alan bir kod gönderilmeli veya alan boş bırakılmalıdır.</td></tr>
+<tr><td>Hata cevabı</td><td>Kurala uymayan fatura kaydedilmez.</td><td><code>ErrorCode</code> ile <code>ErrorMessage</code> birlikte kaydedilmelidir.</td></tr>
+</tbody></table></div><!-- vbt-source: InvoiceValidation.ValidateYatirimTesvikTaxExemption; InvoiceValidation AccountingCost; EnvelopeSchematron.xslt -->
+
+<h2 id="portal-kullanicilari-icin">Portal kullanıcıları için</h2>
+<div class="table-wrapper"><table><thead><tr><th>İşlem</th><th>Portal davranışı</th><th>Kullanıcı işlemi</th></tr></thead><tbody>
+<tr><td>İstisna kodu</td><td>Kod <code>308</code> veya <code>339</code> değilse fatura kaydedilmez ve "Yatırım teşvik istisna faturalarında İstisna Kodu 308 veya 339 olmalıdır." uyarısı gösterilir.</td><td><strong>Fatura Ek Bilgiler → İstisna Bilgileri</strong> bölümünde harcama tipine uygun kod seçilir.</td></tr>
+<tr><td>KDV dışındaki vergiler</td><td>Kalemde ek vergi varsa fatura kaydedilmez ve "Yatırım teşvik istisna faturalarında KDV dışında vergi bulunamaz; kalemlerdeki ek vergiler kaldırılmalıdır." uyarısı gösterilir.</td><td>Kalemlerdeki ek vergiler kaldırılır.</td></tr>
+</tbody></table></div><!-- vbt-source: edonusum-frontend invoice-create.component.ts SaveGib2026ComplianceValidate; invoice-create.template.html -->
+
+<h2 id="yatirim-tesvik-istisna">Yatırım teşvik istisna faturası</h2>
+<p><code>ProfileId=EARSIVFATURA</code> ve <code>InvoiceTypeCode=YTBISTISNA</code> birleşimini kapsar.</p>
+<div class="table-wrapper"><table><thead><tr><th>Mevcut sözleşme</th><th>28.12.2026 sözleşmesi</th><th>Entegratör gereksinimi</th></tr></thead><tbody>
+<tr><td>Harcama tipi <code>01</code> olan kalemin <code>0015</code> KDV satırında <code>308</code>, harcama tipi <code>02</code> olan kalemde <code>339</code> aranır.</td><td>Kalem kuralı devam eder. Ayrıca belge toplamındaki bütün vergi satırlarında <code>308</code> veya <code>339</code> bulunur.</td><td>Kod yalnız KDV satırına değil, belge toplamındaki diğer vergi satırlarına da yazılmalıdır.</td></tr>
+</tbody></table></div>
+<p><b>Request alanları</b></p>
+<div class="table-wrapper"><table class="request-field-table"><thead><tr><th>Alan</th><th>Değer / biçim</th><th>Kullanım</th></tr></thead><tbody>
+<tr><td><code>ProfileId</code></td><td><code>EARSIVFATURA</code></td><td>Kuralın uygulandığı profildir.</td></tr>
+<tr><td><code>InvoiceTypeCode</code></td><td><code>YTBISTISNA</code></td><td><code>ProfileId=EARSIVFATURA</code> ile birlikte gönderildiğinde kural uygulanır.</td></tr>
+<tr><td><code>TaxTotal[].TaxSubtotal[].TaxCategory.TaxExemptionReasonCode</code></td><td><code>308</code> veya <code>339</code></td><td>Belge toplamındaki her vergi satırında gönderilmelidir; <code>0015</code> dışındaki vergi kodları da kapsamdadır.</td></tr>
+<tr><td><code>InvoiceLine[].Item.CommodityClassification[].Value</code></td><td><code>01</code> veya <code>02</code></td><td>Kalemin harcama tipidir; istisna kodunu belirler.</td></tr>
+<tr><td><code>InvoiceLine[].TaxTotal.TaxSubtotal[].TaxCategory.TaxExemptionReasonCode</code></td><td><code>01</code> için <code>308</code>, <code>02</code> için <code>339</code></td><td>Kalemin <code>0015</code> KDV satırında gönderilmesi gereken mevcut kuraldır.</td></tr>
+</tbody></table></div><!-- vbt-source: InvoiceValidation.ValidateYatirimTesvikTaxExemption; GİB YatirimTesvikTaxExemptionReasonCode kontrolü -->
+
+<h2 id="muhasebe-kodu">AccountingCost kod listesi</h2>
+<p>Tüm e-Arşiv Fatura tiplerini kapsar. Alan UBL belgesinde <code>cbc:AccountingCost</code> olarak yer alır.</p>
+<div class="table-wrapper"><table><thead><tr><th>Mevcut sözleşme</th><th>28.12.2026 sözleşmesi</th><th>Entegratör gereksinimi</th></tr></thead><tbody>
+<tr><td>Değer yalnız <code>InvoiceTypeCode=SGK</code> faturalarında kod listesine göre denetlenir.</td><td>Dolu gönderilen değer bütün fatura tiplerinde denetlenir. SGK faturalarında alan zorunlu kalır; diğer tiplerde isteğe bağlıdır.</td><td>—</td></tr>
+</tbody></table></div>
+<p><b>Request alanları</b></p>
+<div class="table-wrapper"><table class="request-field-table"><thead><tr><th>Alan</th><th>Değer / biçim</th><th>Kullanım</th></tr></thead><tbody>
+<tr><td><code>AccountingCost</code></td><td><code>SAGLIK_ECZ</code>, <code>SAGLIK_HAS</code>, <code>SAGLIK_OPT</code>, <code>SAGLIK_MED</code>, <code>ABONELIK</code>, <code>MAL_HIZMET</code> veya <code>DIGER</code></td><td>Kullanılmıyorsa alan gönderilmemeli veya boş bırakılmalıdır. Yalnız boşluk karakteri içeren değer reddedilir.</td></tr>
+</tbody></table></div><!-- vbt-source: InvoiceRequestModel.AccountingCost; InvoiceValidation; AccountCostType -->
+
+<h2 id="hata-sozlesmesi">Validasyon ve hata sözleşmesi</h2>
+<p>Hazır UBL gönderiminde GİB şematron denetimi önce çalıştığı için aynı kural farklı bir mesajla döner.</p>
+<div class="table-wrapper"><table class="reference-table-wide"><thead><tr><th>Gönderim</th><th>Kod</th><th>Gözlenebilir mesaj</th><th>Entegratör aksiyonu</th></tr></thead><tbody>
+<tr><td>JSON / platform XML</td><td><code>SCHEME</code></td><td>Yatırım teşvik ISTISNA faturasında belge toplamındaki bütün vergi satırlarının istisna kodu 308 veya 339 olmalıdır.</td><td>Belge toplamındaki bütün vergi satırlarına <code>308</code> veya <code>339</code> yazılmalıdır.</td></tr>
+<tr><td>JSON / platform XML</td><td><code>SCM0001</code></td><td>InvoiceType.AccountingCost için girilen kod geçerli değildir!</td><td>Listeden bir kod gönderilmeli veya alan boş bırakılmalıdır.</td></tr>
+<tr><td>Hazır UBL</td><td>Şematron</td><td>Yatırım Teşvik İstisna faturasında cac:TaxSubtotal elemanlarında 308 veya 339 kodlu cbc:TaxExemptionReasonCode içermesi gerekmektedir.</td><td><code>cac:TaxTotal/cac:TaxSubtotal</code> satırlarındaki istisna kodları tamamlanmalıdır.</td></tr>
+<tr><td>Hazır UBL</td><td>Şematron</td><td>Geçersiz cbc:AccountingCost elemanı değeri : '…'. Geçerli cbc:AccountingCost değerleri için AccountingCostCodeList listesine bakınız.</td><td><code>cbc:AccountingCost</code> değeri düzeltilmeli veya eleman kaldırılmalıdır.</td></tr>
+</tbody></table></div><!-- vbt-source: InvoiceValidation; OutgoingInvoiceService.AddOutgoingInvoiceByUbl; EnvelopeSchematron.xslt -->
+
+<h2 id="gecis-kontrol-listesi">Geçiş kontrol listesi</h2>
+<ol>
+<li>Yatırım teşvik istisna faturası düzenleniyorsa belge toplamındaki her vergi satırının <code>308</code> veya <code>339</code> kodu taşıdığı doğrulanmalıdır.</li>
+<li><code>AccountingCost</code> alanını dolduran entegrasyonlarda değer eşlemesi kod listesine göre güncellenmelidir.</li>
+<li>Hata yanıtlarında kod ve mesajın birlikte kaydedildiği doğrulanmalıdır.</li>
+</ol>
+<p>Yürürlükteki kurallar için <a href="kullanim-senaryolari.html#h-ozel-fatura-tipleri">Özel fatura tipleri</a> ve <a href="request-ubl-xml-mapping.html">Request/UBL mapping</a> sayfalarına bakın.</p>
+<p>Resmî paket ve yürürlük duyurusu <a href="https://ebelge.gib.gov.tr/duyurular.html" rel="noopener noreferrer">GİB e-Belge duyuruları</a> sayfasında yayımlanır.</p>
+</section>
+<!-- vbt:pagination:start -->
+<nav class="docs-pagination" aria-label="Sayfalar">
+<a class="docs-page-link docs-page-previous" href="request-ubl-xml-mapping.html"><span>Önceki</span><strong>Request → UBL XML Mapping</strong></a>
+<a class="docs-page-link docs-page-next" href="teknik-referans.html"><span>Sonraki</span><strong>Teknik Referans</strong></a>
+</nav>
+<!-- vbt:pagination:end -->
+</article></main>
+<!-- vbt:toc:start -->
+<aside class="docs-toc" aria-label="Bu sayfada"><div class="docs-toc-inner"><div class="docs-toc-title">Bu sayfada</div><nav data-docs-toc></nav></div></aside>
+</div>
+<!-- vbt:toc:end -->
+<!-- vbt:page-tools:start -->
+<div class="search-overlay" id="searchOverlay" onclick="search.closeSearchOnOverlay(event)"><div class="search-modal" onclick="event.stopPropagation()"><div class="search-input-wrapper"><input type="text" class="search-input" id="searchInput" placeholder="EARSIVFATURA, internet satışı, ÖKC, iptal, itiraz, endpoint..." autocomplete="off"><button class="search-close" type="button" onclick="search.closeSearch()" aria-label="Aramayı kapat">×</button></div><div class="search-results" id="searchResults"></div></div></div>
+<button class="scroll-top" id="scrollTop" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Başa dön"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<script>window.SEARCH_CONFIG={"contentSelector":".docs-article","maxResults":60,"promptText":"Ürün, endpoint, model alanı, hata kodu veya UBL terimi yazın.","externalItems":[{"title":"e-Arşiv Fatura Nedir?","text":"e-Arşiv Fatura'nın kapsamı, ProfileID ayrımı, teknik kimliği ve belge yaşam döngüsü.","keywords":"Başlangıç e-Arşiv Fatura EARSIVFATURA","url":"earsiv-fatura-nedir.html","sectionType":"Sayfa"},{"title":"GİB Referansı","text":"GİB paketi, kullanım yöntemi, teknik gereksinimler ve resmi kaynaklar.","keywords":"Teknik Temel GİB UBL-TR VUK 509","url":"gib-teknik-gereksinimleri.html","sectionType":"Sayfa"},{"title":"Kullanım Senaryoları","text":"Normal satış, internet satışı, ÖKC, tevkifat ve mükerrer/iade akışları için karar ağacı.","keywords":"Senaryolar internet satışı ÖKC tevkifat","url":"kullanim-senaryolari.html","sectionType":"Sayfa"},{"title":"İptal ve İtiraz Durum Takibi","text":"GİB Portal ile senkronize iptal/itiraz durum modeli, yasal süreler ve entegratör sorumlulukları.","keywords":"İptal İtiraz GİB Portal durum takibi","url":"iptal-itiraz-durum-takibi.html","sectionType":"Sayfa"},{"title":"Entegratör Sorumlulukları","text":"Entegratörün veri hazırlama, doğrulama ve belge oluşturma sürecindeki sorumlulukları.","keywords":"Sorumluluklar entegratör","url":"entegrator-sorumluluklari.html","sectionType":"Sayfa"},{"title":"Platform Sorumlulukları","text":"Platformun otomatik işlemleri, validasyon kuralları, hata yanıtları ve iptal ön koşulları.","keywords":"Sorumluluklar platform validasyon","url":"platform-sorumluluklari.html","sectionType":"Sayfa"},{"title":"Entegratör API Endpoint Referansı","text":"Entegratörün doğrudan ERP/API entegrasyonunda kullandığı belge endpointleri, alan sözleşmeleri ve yanıt örnekleri.","keywords":"API endpoint request response entegratör","url":"entegrator-api-endpoint-referansi.html","sectionType":"Sayfa"},{"title":"Portal API Endpoint Referansı","text":"Portal UI'ın e-Arşiv Fatura grid, e-posta ve iptal/itiraz tamamlama akışlarında kullandığı endpoint sözleşmeleri.","keywords":"API Portal e-posta iptal itiraz","url":"portal-api-endpoint-referansi.html","sectionType":"Sayfa"},{"title":"Request Örnekleri","text":"Normal satış, internet satışı, ÖKC, tevkifat ve iptal/itiraz senaryoları için JSON ve ByXml endpointlerine ayrılmış kopyalanabilir request örnekleri.","keywords":"Örnekler JSON request endpoint XML ByXml","url":"request-ornekleri.html","sectionType":"Sayfa"},{"title":"Request → UBL XML Mapping","text":"Entegratörün gönderdiği JSON alanlarının UBL Invoice XML'deki karşılığını gösteren referans tablo.","keywords":"API UBL XML mapping","url":"request-ubl-xml-mapping.html","sectionType":"Sayfa"},{"title":"28 Aralık 2026 GİB Değişiklikleri","text":"YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.","keywords":"Gelecek Değişiklikler GİB istisna 308 339 YTBISTISNA AccountingCost muhasebe kodu","url":"gib-2026-12-28-degisiklikleri.html","sectionType":"Sayfa"},{"title":"Teknik Referans","text":"Enum değerleri, hata/mesaj kodları, validasyon referansları ve kaynak bölüm bağlantıları.","keywords":"Referans enum hata kodları validasyon","url":"teknik-referans.html","sectionType":"Sayfa"},{"title":"Changelog","text":"e-Arşiv Fatura rehberindeki business ve teknik içerik değişikliklerinin tarihçesi.","keywords":"Referans changelog değişiklik","url":"changelog.html","sectionType":"Sayfa"},{"title":"Sıkça Sorulan Sorular","text":"Senaryo seçimi, iptal, itiraz, çıktı, API ve UBL hakkında sık sorulan sorular.","keywords":"SSS sorular","url":"sss.html","sectionType":"Sayfa"}]};window.READING_PROGRESS_CONFIG={elementId:'readingProgress',contentSelector:'.docs-article'};</script>
+<script src="../../../assets/vbt-document-template/feature-packages/full.js"></script>
+<!-- vbt:page-tools:end -->
+</body>
+</html>
