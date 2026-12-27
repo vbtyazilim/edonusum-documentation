@@ -23,7 +23,7 @@
       "enabled": true,
       "target": "gib-2026-12-28-degisiklikleri",
       "label": "Gelecek Değişiklikler",
-      "ariaLabel": "28 Aralık 2026 tarihli e-Arşiv Fatura değişikliklerini inceleyin"
+      "ariaLabel": "28 Aralık 2026 tarihli e-Arşiv Fatura değişikliklerini ve 25 Aralık düzeltmesini inceleyin"
     }
   },
   "sections": [
@@ -215,7 +215,7 @@
         {
           "slug": "gib-2026-12-28-degisiklikleri",
           "title": "28 Aralık 2026 GİB Değişiklikleri",
-          "description": "YTB istisna faturaları ve AccountingCost kod listesi için 28 Aralık 2026 tarihli GİB kuralları.",
+          "description": "25 Aralık düzeltmesiyle 308/339 şartı yalnız KDV satırlarına uygulanacak. AccountingCost kuralları ve 28 Aralık geçişi.",
           "eyebrow": "Gelecek Değişiklikler",
           "keywords": [
             "Gelecek Değişiklikler",
@@ -228,8 +228,8 @@
             "muhasebe kodu"
           ],
           "homeCard": {
-            "label": "Gelecek Değişiklikler",
-            "description": "YTB istisna kodu ve AccountingCost kuralları ile hazırlık kontrolü.",
+            "label": "25 Aralık düzeltmesi",
+            "description": "YTB istisnasında 308/339 kontrolü yalnız KDV satırlarına uygulanacak.",
             "action": "Planlanan değişiklikleri inceleyin"
           }
         }
