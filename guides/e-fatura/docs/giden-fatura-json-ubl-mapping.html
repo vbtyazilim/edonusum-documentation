@@ -129,6 +129,23 @@
 <tr><td><code>03</code> veya <code>04</code></td><td><code>SATIS</code> veya <code>IADE</code></td><td><code>ISTISNA</code> kullanılamaz; KDV oranı sıfır olamaz.</td></tr>
 </tbody></table></div>
 <div class="callout callout-info"><b>İstisna kodu eşleşmesi:</b> <code>YATIRIMTESVIK + ISTISNA</code> bağlamında <code>ItemClassificationCode=01</code> olan kalemin <code>0015</code> KDV kırılımında <code>TaxExemptionReasonCode=308</code>; <code>ItemClassificationCode=02</code> olan kalemde <code>339</code> bulunmalıdır. <!-- vbt-source: InvoiceValidation.ValidateYatirimTesvikTaxExemption; GİB UBL-TR_Common_Schematron.xml --></div>
+<h4 id="h-ytb-istisna-tutarlari">Yatırım teşvik istisnasında KDV ve ödenecek tutar</h4>
+<p><code>ProfileId=YATIRIMTESVIK</code> ve <code>InvoiceTypeCode=ISTISNA</code> için <strong>ERP, ödenecek tutarı KDV hariç hesaplayıp göndermelidir.</strong> JSON, ByXml ve hazır UBL gönderimlerinde VBT, iletilen tutarları aktarır. KDV, gönderilen toplamdan ikinci kez düşülmez.</p>
+<!-- vbt-source: OutgoingInvoiceService.cs:639,1010-1016,1398,1597-1605,2493,4185; VbtTicari.Service/MapperExtension/Ubl/UblToRequestModelMapper.cs:58-88; Core/Vbt.Core.Ubl/DocumentMapper/UblToRequestModelMapper.cs:1225-1228,1767-1802; RequestModelToUblMapper.cs:882-902,1159-1167,1231-1235 -->
+<p>Kalemin ve belgenin <code>0015</code> KDV alt toplamında gerçek oran ve hesaplanan KDV tutarı gönderilmelidir. Harcama tipi <code>01</code> için <code>308</code>, <code>02</code> için <code>339</code> kullanılmalıdır. KDV alt toplamında <code>CalculationSequenceNumeric</code> değeri <code>-1</code> olmalıdır. Bu değer, KDV’nin fatura toplamına eklenmediğini gösterir.</p>
+<p>İndirim ve ön ödeme olmayan 100 TL’lik tek kalemde KDV oranı %20 ise <strong>ÖTV’siz 100 TL, 10 TL ÖTV ile 110 TL</strong> ödenir. ÖTV, vergi toplamına ve ödenecek tutara eklenmelidir.</p>
+<div class="table-wrapper"><table class="mapping-rule-table"><thead><tr><th>JSON / ByXml alanı</th><th>ÖTV’siz</th><th>10 TL ÖTV ile</th></tr></thead><tbody>
+<tr><td><code>TaxTotal[].<wbr>TaxSubtotal[].<wbr>TaxableAmount</code> (KDV matrahı)</td><td>100 TL</td><td>110 TL</td></tr>
+<tr><td><code>TaxTotal[].<wbr>TaxSubtotal[].<wbr>TaxAmount</code> (KDV satırı)</td><td>20 TL</td><td>22 TL</td></tr>
+<tr><td><code>InvoiceLine[].<wbr>TaxTotal.<wbr>TaxSubtotal[].<wbr>TaxAmount</code> (KDV satırı)</td><td>20 TL</td><td>22 TL</td></tr>
+<tr><td><code>InvoiceLine[].<wbr>TaxTotal.<wbr>TaxSubtotal[].<wbr>CalculationSequenceNumeric</code> (KDV satırı)</td><td>-1</td><td>-1</td></tr>
+<tr><td><code>TaxTotal[].<wbr>TaxAmount</code> (belge vergi toplamı)</td><td>0 TL</td><td>10 TL</td></tr>
+<tr><td><code>InvoiceLine[].<wbr>TaxTotal.<wbr>TaxAmount</code> (kalem vergi toplamı)</td><td>0 TL</td><td>10 TL</td></tr>
+<tr><td><code>LegalMonetaryTotal.<wbr>TaxInclusiveAmount</code></td><td>100 TL</td><td>110 TL</td></tr>
+<tr><td><code>LegalMonetaryTotal.<wbr>PayableAmount</code></td><td>100 TL</td><td>110 TL</td></tr>
+</tbody></table></div>
+<p>ÖTV’li örnekte hazır UBL’de <code>cac:TaxTotal/cbc:TaxAmount</code> 10 TL, <code>cac:LegalMonetaryTotal/cbc:PayableAmount</code> 110 TL olmalıdır. 22 TL KDV, <code>cac:TaxSubtotal/cbc:TaxAmount</code> alanında gösterilmelidir. <a href="https://ebelge.gib.gov.tr/dosyalar/kilavuzlar/Yatirim_Tesvik_Kapsaminda_Yapilan_Teslimlere_Iliskin_Fatura_Teknik_Kilavuzu_V1.1.pdf#page=8">GİB Yatırım Teşvik Teknik Kılavuzu, bölüm 2.1.4</a></p>
+<!-- vbt-source: GİB Yatırım Teşvik Teknik Kılavuzu V1.1 2.1.4; EnvelopeSchematron.xslt:1439-1455,1622-1646; Tests/Unit/Test-Gib20261223Validation.ps1 Test-InvoiceAmounts -->
 <h4>Profil Bazlı Alan Kontrolleri</h4>
 <div class="table-wrapper"><table class="mapping-rule-table"><thead><tr><th>Profil</th><th>Zorunlu Değer</th><th>Koşul</th><th>Hata</th></tr></thead><tbody>
 <tr><td><code>IHRACAT</code></td><td>GTİP</td><td>Her kalemde 12 haneli sayısal değer</td><td><code>SCHEME</code></td></tr>
